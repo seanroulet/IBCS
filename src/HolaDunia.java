@@ -3,5 +3,6 @@ public class HolaDunia {
         System.out.println("Hola Dunia!");
         System.out.println("------------------");
         System.out.println("/                / ");
+        System.out.println("/////////////////");
     }
 }
